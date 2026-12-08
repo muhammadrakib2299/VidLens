@@ -4,7 +4,7 @@ pillow>=10.0
 imagehash>=4.3
 
 # Frame extraction / motion + scene detection
-opencv-python-headless>=4.9
+opencv-python-headless>=5.1.0.95
 
 # Claude vision analysis
 anthropic>=0.40
