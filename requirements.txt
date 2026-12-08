@@ -13,7 +13,7 @@ anthropic>=0.40
 faster-whisper>=1.0
 
 # Optional — YouTube / remote URL input
-yt-dlp>=2024.1
+yt-dlp>=2026.10.21
 
 # External binary (NOT pip-installable): ffmpeg + ffprobe must be on PATH.
 #   Windows: https://ffmpeg.org/download.html  or  winget install Gyan.FFmpeg

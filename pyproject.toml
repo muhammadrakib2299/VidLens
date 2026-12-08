@@ -27,8 +27,8 @@ dependencies = [
 
 [project.optional-dependencies]
 transcribe = ["faster-whisper>=1.0"]
-youtube = ["yt-dlp>=2024.1"]
-all = ["faster-whisper>=1.0", "yt-dlp>=2024.1"]
+youtube = ["yt-dlp>=2026.10.21"]
+all = ["faster-whisper>=1.0", "yt-dlp>=2026.10.21"]
 
 [project.scripts]
 vidlens = "vidlens.cli:main"
